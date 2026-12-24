@@ -1,6 +1,6 @@
 {
   "name": "float-picture-in-picture",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "description": "A private, always-on-top picture-in-picture utility for macOS",
   "author": "Shubham Dugar",
   "main": "dist/main.js",
@@ -20,7 +20,9 @@
     "mac": {
       "target": ["dmg"],
       "icon": "build/Float.icns",
-      "category": "public.app-category.utilities"
+      "category": "public.app-category.utilities",
+      "identity": "-",
+      "hardenedRuntime": false
     }
   },
   "devDependencies": {
