@@ -1,0 +1,13 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="UTF-8" /><meta name="viewport" content="width=device-width, initial-scale=1.0" /><title>PiP</title><link rel="stylesheet" href="./styles.css" /></head>
+<body class="pip-body">
+  <div class="pip-frame">
+    <video id="video" autoplay playsinline></video>
+    <div class="pip-overlay"><span class="drag-label">FLOAT</span><div class="pip-actions"><button id="size" title="Toggle size">↗</button><button id="show" title="Choose another window">⌕</button><button id="close" title="Close PiP">×</button></div></div>
+    <div id="error" class="pip-error" hidden><span id="error-message">Capture failed.</span><br /><small>Close this PiP window, choose the source again, or share the error details with me.</small></div>
+    <div id="resize-grip" class="resize-grip" title="Drag to resize"></div>
+  </div>
+  <script src="./pip.js"></script>
+</body>
+</html>

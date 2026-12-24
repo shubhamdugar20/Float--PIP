@@ -1,0 +1,32 @@
+{
+  "name": "float-picture-in-picture",
+  "version": "0.2.0",
+  "description": "A private, always-on-top picture-in-picture utility for macOS",
+  "author": "Shubham Dugar",
+  "main": "dist/main.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "npm run build && electron .",
+    "dev": "npm run build && electron .",
+    "package:mac:arm64": "npm run build && electron-builder --mac dmg --arm64",
+    "package:mac:x64": "npm run build && electron-builder --mac dmg --x64",
+    "release:mac:arm64": "npm run build && electron-builder --mac dmg --arm64 -c.mac.notarize=true -c.forceCodeSigning=true"
+  },
+  "build": {
+    "appId": "app.float.pip",
+    "productName": "Float",
+    "directories": { "output": "release" },
+    "files": ["dist/**/*", "src/renderer/**/*", "package.json"],
+    "mac": {
+      "target": ["dmg"],
+      "icon": "build/Float.icns",
+      "category": "public.app-category.utilities"
+    }
+  },
+  "devDependencies": {
+    "@types/node": "latest",
+    "electron": "^45.8.2",
+    "electron-builder": "latest",
+    "typescript": "latest"
+  }
+}
