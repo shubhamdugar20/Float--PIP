@@ -4,9 +4,16 @@ Float is a macOS picture-in-picture utility. Choose an open window and keep its 
 
 ## Download
 
-Download the latest **Float DMG** from the GitHub Releases page (link to be added when published). Open the DMG, drag Float to Applications, then eject the DMG and launch Float from Applications.
+Download `Float-0.2.0-arm64.dmg` from the [latest GitHub Release](https://github.com/shubhamdugar20/Float--PIP/releases/latest). This build is for Apple Silicon Macs (M1 and later).
 
-The current local builds are not signed or notarized. Public releases should be Developer ID signed and notarized before download links are shared.
+### Install on macOS
+
+1. Download the DMG and open it.
+2. Drag **Float** into **Applications**, then eject the mounted DMG.
+3. Open Float from Applications. Because this release is not signed or notarized, macOS may block it or show an unidentified-developer warning.
+4. If macOS blocks the app, first try opening it once. Then go to **System Settings → Privacy & Security**, scroll to **Security**, and choose **Open Anyway** for Float. Confirm the prompt. Depending on your macOS version, you may instead Control-click Float in Applications, choose **Open**, and confirm **Open** in the dialog.
+
+Only bypass this warning if you trust this app and obtained it from this repository's Releases page. macOS's warning is expected for this unsigned build; it does not itself verify that the download is safe. Future releases should be Developer ID signed and notarized.
 
 ## Permissions
 
@@ -36,7 +43,7 @@ Create an unsigned local Apple Silicon DMG:
 npm run package:mac:arm64
 ```
 
-For public releases, first configure a **Developer ID Application** certificate and Apple notarization credentials as described in the release setup. Never commit signing certificates, API keys, or app-specific passwords.
+For signed public releases, configure a **Developer ID Application** certificate and Apple notarization credentials. Never commit signing certificates, API keys, or app-specific passwords.
 
 ## Known limitations
 
@@ -46,4 +53,4 @@ For public releases, first configure a **Developer ID Application** certificate 
 
 ## License
 
-No license has been selected yet. Until one is added, all rights are reserved; do not assume the source may be reused or redistributed.
+This project is licensed under the MIT License; see [LICENSE](./LICENSE).
