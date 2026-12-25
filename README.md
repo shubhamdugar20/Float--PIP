@@ -4,6 +4,8 @@ Float is a macOS picture-in-picture utility. Choose an open window and keep its 
 
 ![Float window picker preview](./assets/float-picker-preview.png)
 
+![WhatsApp video call kept in Float PiP while working in VS Code](./assets/whatsapp-pip-demo.png)
+
 ## Download
 
 Download `Float-0.2.1-arm64.dmg` from the [latest GitHub Release](https://github.com/shubhamdugar20/Float--PIP/releases/latest). This build is for Apple Silicon Macs (M1 and later).
