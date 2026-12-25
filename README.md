@@ -2,6 +2,8 @@
 
 Float is a macOS picture-in-picture utility. Choose an open window and keep its live contents above your other work. The PiP hides while the selected window is active and returns when you switch away.
 
+![Float window picker preview](./assets/float-picker-preview.png)
+
 ## Download
 
 Download `Float-0.2.1-arm64.dmg` from the [latest GitHub Release](https://github.com/shubhamdugar20/Float--PIP/releases/latest). This build is for Apple Silicon Macs (M1 and later).
@@ -10,9 +12,10 @@ Download `Float-0.2.1-arm64.dmg` from the [latest GitHub Release](https://github
 
 1. Download the DMG and open it.
 2. Drag **Float** into **Applications**, then eject the mounted DMG.
-3. Open Float from Applications. This build has an ad-hoc code signature, but it is not Developer ID signed or notarized, so macOS may block it or show an unidentified-developer warning.
-4. If macOS blocks the app, first try opening it once. Then go to **System Settings → Privacy & Security**, scroll to **Security**, and choose **Open Anyway** for Float. Confirm the prompt. Depending on your macOS version, you may instead Control-click Float in Applications, choose **Open**, and confirm **Open** in the dialog.
-5. If macOS still says the app is damaged, and you trust this download, open Terminal and run `xattr -dr com.apple.quarantine /Applications/Float.app`, then try launching Float again. This removes macOS's download quarantine flag; it does not notarize the app or make an untrusted download safe.
+3. Open Float from Applications. This build is not notarized, so macOS may block it with a message that Apple cannot verify it is free of malware.
+4. To allow it, open Float once and dismiss the warning. Then open **Apple menu → System Settings → Privacy & Security** and scroll down to the **Security** section. Find the message that Float was blocked and click **Open Anyway**. Confirm **Open Anyway** in the next dialog, then launch Float again from Applications.
+5. If **Open Anyway** is not shown, Control-click (or right-click) **Float.app** in Applications, choose **Open**, and confirm **Open**. Only do this if you trust the app and downloaded it from this repository's Releases page.
+6. If macOS still says the app is damaged, and you trust this download, open Terminal and run `xattr -dr com.apple.quarantine /Applications/Float.app`, then try launching Float again. This removes macOS's download quarantine flag; it does not notarize the app or make an untrusted download safe.
 
 Only bypass these warnings if you trust this app and obtained it from this repository's Releases page. macOS's warning is expected for this ad-hoc-signed, unnotarized build; it does not itself verify that the download is safe. Future releases should be Developer ID signed and notarized.
 
